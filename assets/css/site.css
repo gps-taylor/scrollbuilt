@@ -468,3 +468,9 @@ footer .legal{margin-top:28px;padding-top:20px;border-top:1px solid var(--rule-d
 @media (max-width:760px){
 .stat .lede{font-size:19px}
 }
+
+/* a feature that is built but waiting on someone else (carrier approval): one quiet line, no badge */
+.soon{display:block;margin-top:4px;font-size:.82em;font-weight:400;line-height:1.4}
+.ticket .ticks{list-style:none;margin:12px 0 4px;display:grid;gap:8px;font-size:17px;font-weight:500}
+.ticket .ticks li{display:flex;gap:10px;align-items:flex-start}
+.ticket .ticks li:before{content:"";flex:0 0 18px;height:18px;margin-top:3px;background:currentColor;-webkit-mask:var(--tick) center/contain no-repeat;mask:var(--tick) center/contain no-repeat}
