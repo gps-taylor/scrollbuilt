@@ -2,4 +2,5 @@ User-agent: *
 Allow: /
 Disallow: /steve-breck-pools/
 Disallow: /films/
+Disallow: /prompts/
 Sitemap: https://scrollbuilt.com/sitemap.xml
