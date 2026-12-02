@@ -17,3 +17,7 @@
   X-Robots-Tag: noindex, nofollow
 /films/*
   X-Robots-Tag: noindex, nofollow
+/landscape-demo/*
+  X-Robots-Tag: noindex, nofollow
+/prompts/*
+  X-Robots-Tag: noindex, nofollow
