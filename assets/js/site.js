@@ -91,11 +91,12 @@
   let draftsOpen = true;
   if (tryForm) tryForm.addEventListener('submit', e => {
     const t = tryForm.trade.value;
-    if (draftsOpen && t !== 'other') return;
+    if (draftsOpen && (t === 'pools' || t === 'landscaping')) return;
     e.preventDefault();
     const q = new URLSearchParams({ business: tryForm.name.value.trim(), market: tryForm.city.value.trim(), ref: 'home' });
-    if (t === 'pools') q.set('industry', 'Pools & spas');
-    if (t === 'landscaping') q.set('industry', 'Landscaping & outdoor living');
+    // The trade they picked carries over, so the short form doesn't ask it twice.
+    const industry = { pools: 'Pools & spas', landscaping: 'Landscaping & outdoor living', 'custom-homes': 'Custom homes', remodel: 'Remodeling', roofing: 'Roofing & solar', adu: 'ADUs & casitas', decks: 'Decks, patios & pergolas', other: 'Other' }[t];
+    if (industry) q.set('industry', industry);
     location.href = 'contact.html?' + q;
   });
   if (api && app && (drafts.length || tryForm)) {
@@ -123,6 +124,8 @@
     if (pre('market', 80)) form.market.value = pre('market', 80);
     if (pre('phone', 40)) form.phone.value = pre('phone', 40);
     form.business.value = pre('business', 80); form.ref.value = pre('ref', 20);
+    // Arriving from the first screen: the trade is known, so start at the ZIP code.
+    if (pre('ref', 20) === 'home' && form.industry.value && form.zip && !form.zip.value) form.zip.focus({ preventScroll: true });
     // Only a link to one of our own draft sites is passed on to the team.
     if (/^https:\/\/[a-z0-9-]+\.scrollbuilt\.site\//.test(pre('draft', 300))) form.draft.value = pre('draft', 300);
     if (form.draft.value || pre('ref', 20) === 'draft') {
