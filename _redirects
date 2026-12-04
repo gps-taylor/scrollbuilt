@@ -1,2 +1,5 @@
 # Pilot short links (scrollbuilt.com/r/<code>): the app looks up the code and sends the visitor to the draft.
 /r/* https://api.scrollbuilt.com/r/:splat 302
+# The pool visualizer help page became the AI visualizer (every trade). help/pool-visualizer.html also forwards on hosts without this file.
+/help/pool-visualizer.html /help/ai-visualizer.html 301
+/help/pool-visualizer /help/ai-visualizer 301
