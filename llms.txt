@@ -25,4 +25,6 @@
 - [Help for customers](https://scrollbuilt.com/help/)
 - [The AI visualizer](https://scrollbuilt.com/help/ai-visualizer.html)
 - [Guides](https://scrollbuilt.com/guides/)
+- [How homeowners use ChatGPT to find contractors](https://scrollbuilt.com/guides/show-up-in-chatgpt.html)
+- [AI pool design and AI backyard design: how homeowners use visualizers](https://scrollbuilt.com/guides/ai-pool-and-backyard-design.html)
 - [Connect your web address](https://scrollbuilt.com/guides/connect-your-domain/)
