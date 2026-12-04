@@ -3,4 +3,5 @@ Allow: /
 Disallow: /steve-breck-pools/
 Disallow: /films/
 Disallow: /prompts/
+Disallow: /social/
 Sitemap: https://scrollbuilt.com/sitemap.xml
