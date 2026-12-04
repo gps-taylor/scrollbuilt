@@ -122,6 +122,8 @@
     // Arriving from a draft they just made (or a preview we sent): carry what we already know.
     const pre = (k, max) => (qs.get(k) || '').slice(0, max);
     if (pre('market', 80)) form.market.value = pre('market', 80);
+    // "City or ZIP" on the first screen: a ZIP code fills the ZIP box too.
+    if (/^\d{5}$/.test(pre('market', 80)) && form.zip && !form.zip.value) form.zip.value = pre('market', 80);
     if (pre('phone', 40)) form.phone.value = pre('phone', 40);
     form.business.value = pre('business', 80); form.ref.value = pre('ref', 20);
     // Arriving from the first screen: the trade is known, so start at the ZIP code.
