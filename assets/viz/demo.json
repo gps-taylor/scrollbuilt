@@ -3,7 +3,7 @@
   "trade": "pools",
   "tab": "Pools",
   "before": "assets/viz/pools/before.webp",
-  "beforeAlt": "Sample backyard photo: a bare desert backyard with a block wall",
+  "beforeAlt": "Sample backyard photo: a bare dirt yard behind a Spanish-style home with an arched covered patio",
   "afterAlt": "Sample AI concept of a pool in the same backyard",
   "chips": [
    {
@@ -59,8 +59,8 @@
   "trade": "landscaping",
   "tab": "Yards",
   "before": "assets/viz/landscaping/before.webp",
-  "beforeAlt": "Sample yard photo: the back of a two-storey house with a patchy lawn",
-  "afterAlt": "Sample AI concept of the same yard, landscaped",
+  "beforeAlt": "Sample yard photo: bare dirt and dead grass behind a desert-modern home with glass sliders",
+  "afterAlt": "Sample AI concept of the same yard as a finished outdoor living space",
   "chips": [
    {
     "key": "ground",
@@ -90,7 +90,7 @@
      {
       "value": "yes",
       "label": "Fire pit",
-      "lead": "fire pit"
+      "lead": "fire pit lounge"
      }
     ]
    }
@@ -105,7 +105,9 @@
    "person": "Daniel K.",
    "city": "Gilbert",
    "fixed": [
-    "desert planting"
+    "desert planting",
+    "shade trees",
+    "landscape lighting"
    ],
    "photo": "yard photo attached",
    "note": "Weekends are best"
