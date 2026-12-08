@@ -404,7 +404,14 @@ footer .legal{margin-top:28px;padding-top:20px;border-top:1px solid var(--rule-d
 .mnav ul{position:absolute;right:0;top:calc(100% + 10px);min-width:230px;list-style:none;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:var(--r);box-shadow:0 12px 32px rgba(18,20,23,.22);padding:8px}
 .mnav a{display:flex;align-items:center;min-height:46px;padding:0 14px;font-size:16px;font-weight:500;border-radius:4px}
 .mnav a:hover,.mnav a[aria-current=page]{background:var(--paper-2)}
-@media (max-width:980px){.mnav{display:block}}
+/* Log in and Get started: in the phone menu, and "Log in" beside the button on wider screens */
+.mnav ul{max-height:calc(100vh - 96px);overflow:auto}
+.mnav li.mnav-sep{border-top:1px solid var(--rule);margin-top:6px;padding-top:6px}
+.mnav a.mnav-go{margin-top:6px;background:var(--brand);color:var(--ink);font-weight:600}
+.mnav a.mnav-go:hover{background:var(--brand);filter:brightness(1.05)}
+.nav-login{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font-weight:500}
+.nav-login:hover{text-decoration:underline;text-underline-offset:6px}
+@media (max-width:980px){.mnav{display:block}.nav-login{display:none}}
 .plans.one{max-width:760px}
 @media (min-width:900px){.plans.one{grid-template-columns:1fr}}
 .plan .btns{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}
