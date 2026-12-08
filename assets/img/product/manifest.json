@@ -1,0 +1,506 @@
+{
+ "_": "- class \"site\": the contractor's website (drafts, the live site, the editor on the page, the\n  visualizer, AI chat on the site). Marketing pages may show these whole.\n- class \"admin\": the contractor's dashboard. Whole screens belong on how-to pages (help guides,\n  Switching, FAQ); marketing pages show a legible detail crop instead.",
+ "shots": {
+  "today": {
+   "class": "admin",
+   "alt": "ScrollBuilt Today screen on a phone: follow up with a pool lead today and who to call back",
+   "framed": "today-{360,720}.{avif,webp}",
+   "screen": "screen-today-{390,780}.webp",
+   "usedBefore": [
+    "faq.html",
+    "index.html",
+    "what-you-get.html"
+   ],
+   "usedOn": [
+    "faq.html",
+    "help/leads-and-follow-ups.html",
+    "index.html"
+   ]
+  },
+  "today-week": {
+   "class": "admin",
+   "alt": "ScrollBuilt Today screen on a phone with this week's visits, leads and calls, and the AI visibility score",
+   "framed": "today-week-{360,720}.{avif,webp}",
+   "screen": "screen-today-week-{390,780}.webp",
+   "usedBefore": [],
+   "usedOn": []
+  },
+  "leads": {
+   "class": "admin",
+   "alt": "ScrollBuilt lead inbox on a phone showing new pool leads from the website form, chat and AI visualizer",
+   "framed": "leads-{360,720}.{avif,webp}",
+   "screen": "screen-leads-{390,780}.webp",
+   "usedBefore": [
+    "index.html",
+    "landscapers.html",
+    "pool-builders.html",
+    "pricing.html",
+    "what-you-get.html"
+   ],
+   "usedOn": [
+    "faq.html",
+    "help/leads-and-follow-ups.html"
+   ]
+  },
+  "lead-form": {
+   "class": "admin",
+   "alt": "A new pool lead from the website form in ScrollBuilt, with Call, Text and Email buttons",
+   "framed": "lead-form-{360,720}.{avif,webp}",
+   "screen": "screen-lead-form-{390,780}.webp",
+   "usedBefore": [
+    "what-you-get.html"
+   ],
+   "usedOn": [
+    "help/leads-and-follow-ups.html"
+   ]
+  },
+  "chat-inbox": {
+   "class": "admin",
+   "alt": "ScrollBuilt website chat inbox on a phone: the AI assistant answering a homeowner about a saltwater pool",
+   "framed": "chat-inbox-{360,720}.{avif,webp}",
+   "screen": "screen-chat-inbox-{390,780}.webp",
+   "usedBefore": [],
+   "usedOn": [
+    "help/leads-and-follow-ups.html"
+   ]
+  },
+  "lead-visualizer": {
+   "class": "admin",
+   "alt": "An AI pool visualizer request in ScrollBuilt with the homeowner's yard photo, the AI concept and their picks",
+   "framed": "lead-visualizer-{360,720}.{avif,webp}",
+   "screen": "screen-lead-visualizer-{390,780}.webp",
+   "usedBefore": [
+    "ai-visualizer.html",
+    "pricing.html"
+   ],
+   "usedOn": [
+    "help/ai-visualizer.html"
+   ]
+  },
+  "site-chat": {
+   "class": "site",
+   "alt": "AI website chat on a pool builder's site answering a homeowner's question about a saltwater pool and spa",
+   "framed": "site-chat-{360,720}.{avif,webp}",
+   "screen": "screen-site-chat-{390,780}.webp",
+   "usedBefore": [
+    "what-you-get.html"
+   ],
+   "usedOn": [
+    "index.html"
+   ]
+  },
+  "proposal": {
+   "class": "admin",
+   "alt": "A ScrollBuilt proposal page on a phone: freeform pool and spa with prices and an estimated total",
+   "framed": "proposal-{360,720}.{avif,webp}",
+   "screen": "screen-proposal-{390,780}.webp",
+   "usedBefore": [
+    "custom.html"
+   ],
+   "usedOn": [
+    "help/leads-and-follow-ups.html"
+   ]
+  },
+  "proposal-opened": {
+   "class": "admin",
+   "alt": "A pool lead in ScrollBuilt showing that the homeowner opened the proposal",
+   "framed": "proposal-opened-{360,720}.{avif,webp}",
+   "screen": "screen-proposal-opened-{390,780}.webp",
+   "usedBefore": [
+    "index.html",
+    "landscapers.html",
+    "pool-builders.html",
+    "what-you-get.html"
+   ],
+   "usedOn": [
+    "help/leads-and-follow-ups.html"
+   ]
+  },
+  "review-request": {
+   "class": "admin",
+   "alt": "A Google review request email sent by ScrollBuilt for a pool builder after a finished job",
+   "framed": "review-request-{360,720}.{avif,webp}",
+   "screen": "screen-review-request-{390,780}.webp",
+   "usedBefore": [
+    "what-you-get.html"
+   ],
+   "usedOn": [
+    "help/leads-and-follow-ups.html"
+   ]
+  },
+  "ai-report": {
+   "class": "admin",
+   "alt": "ScrollBuilt monthly AI visibility report on a phone: score, what an AI assistant said and the checks",
+   "framed": "ai-report-{360,720}.{avif,webp}",
+   "screen": "screen-ai-report-{390,780}.webp",
+   "usedBefore": [
+    "index.html",
+    "landscapers.html",
+    "pool-builders.html",
+    "pricing.html",
+    "what-you-get.html"
+   ],
+   "usedOn": [
+    "faq.html"
+   ]
+  },
+  "address-map": {
+   "class": "admin",
+   "alt": "Switching to ScrollBuilt: the map from old website addresses to the new pages, with redirects",
+   "framed": "address-map-{360,720}.{avif,webp}",
+   "screen": "screen-address-map-{390,780}.webp",
+   "usedBefore": [
+    "pricing.html",
+    "switching.html",
+    "what-you-get.html"
+   ],
+   "usedOn": [
+    "help/moving-from-your-old-site.html",
+    "switching.html"
+   ]
+  },
+  "switch-paste": {
+   "class": "admin",
+   "alt": "Switching to ScrollBuilt on a phone: paste your current web address to bring over your old site",
+   "framed": "switch-paste-{360,720}.{avif,webp}",
+   "screen": "screen-switch-paste-{390,780}.webp",
+   "usedBefore": [
+    "switching.html"
+   ],
+   "usedOn": [
+    "help/moving-from-your-old-site.html",
+    "switching.html"
+   ]
+  },
+  "domain-waiting": {
+   "class": "admin",
+   "alt": "Connecting a web address in ScrollBuilt: waiting for your change at the domain registrar",
+   "framed": "domain-waiting-{360,720}.{avif,webp}",
+   "screen": "screen-domain-waiting-{390,780}.webp",
+   "usedBefore": [
+    "switching.html"
+   ],
+   "usedOn": [
+    "help/connecting-your-web-address.html",
+    "switching.html"
+   ]
+  },
+  "domain-connected": {
+   "class": "admin",
+   "alt": "A web address connected to a ScrollBuilt site and set as the main address",
+   "framed": "domain-connected-{360,720}.{avif,webp}",
+   "screen": "screen-domain-connected-{390,780}.webp",
+   "usedBefore": [
+    "index.html",
+    "pricing.html",
+    "switching.html"
+   ],
+   "usedOn": [
+    "faq.html",
+    "help/connecting-your-web-address.html"
+   ]
+  },
+  "editor-text": {
+   "class": "site",
+   "alt": "Editing a heading on the ScrollBuilt editor on a phone",
+   "framed": "editor-text-{360,720}.{avif,webp}",
+   "screen": "screen-editor-text-{390,780}.webp",
+   "usedBefore": [],
+   "usedOn": [
+    "help/editing-words-and-photos.html"
+   ]
+  },
+  "ask-ai": {
+   "class": "admin",
+   "alt": "Ask AI in the ScrollBuilt editor: a plain-words request and the change it suggests, ready to apply",
+   "framed": "ask-ai-{360,720}.{avif,webp}",
+   "screen": "screen-ask-ai-{390,780}.webp",
+   "usedBefore": [
+    "index.html",
+    "pricing.html"
+   ],
+   "usedOn": [
+    "help/asking-for-a-change.html"
+   ]
+  },
+  "start-draft": {
+   "class": "site",
+   "alt": "A pool builder's draft website appearing in ScrollBuilt with the business name on it",
+   "framed": "start-draft-{360,720}.{avif,webp}",
+   "screen": "screen-start-draft-{390,780}.webp",
+   "usedBefore": [
+    "index.html",
+    "what-you-get.html"
+   ],
+   "usedOn": [
+    "help/getting-started.html",
+    "index.html",
+    "what-you-get.html"
+   ]
+  },
+  "draft-pools-1": {
+   "class": "site",
+   "alt": "A pool builder's new website from ScrollBuilt on a phone: the scroll film of a backyard becoming a pool",
+   "framed": "draft-pools-1-{360,720}.{avif,webp}",
+   "screen": "screen-draft-pools-1-{390,780}.webp",
+   "usedBefore": [
+    "pool-builders.html",
+    "what-you-get.html"
+   ],
+   "usedOn": [
+    "pool-builders.html",
+    "what-you-get.html"
+   ]
+  },
+  "draft-pools-2": {
+   "class": "site",
+   "alt": "A pool builder's ScrollBuilt website on a phone explaining each step of the pool build",
+   "framed": "draft-pools-2-{360,720}.{avif,webp}",
+   "screen": "screen-draft-pools-2-{390,780}.webp",
+   "usedBefore": [
+    "pool-builders.html"
+   ],
+   "usedOn": [
+    "pool-builders.html"
+   ]
+  },
+  "draft-pools-3": {
+   "class": "site",
+   "alt": "The design consult form on a pool builder's ScrollBuilt website, where homeowners become leads",
+   "framed": "draft-pools-3-{360,720}.{avif,webp}",
+   "screen": "screen-draft-pools-3-{390,780}.webp",
+   "usedBefore": [
+    "pool-builders.html"
+   ],
+   "usedOn": [
+    "pool-builders.html"
+   ]
+  },
+  "draft-landscaping-1": {
+   "class": "site",
+   "alt": "A landscaper's new website from ScrollBuilt on a phone: the scroll film of a bare lot becoming a finished yard",
+   "framed": "draft-landscaping-1-{360,720}.{avif,webp}",
+   "screen": "screen-draft-landscaping-1-{390,780}.webp",
+   "usedBefore": [
+    "landscapers.html"
+   ],
+   "usedOn": [
+    "landscapers.html"
+   ]
+  },
+  "draft-landscaping-2": {
+   "class": "site",
+   "alt": "A landscaper's ScrollBuilt website on a phone showing landscape design, hardscape, outdoor living and planting",
+   "framed": "draft-landscaping-2-{360,720}.{avif,webp}",
+   "screen": "screen-draft-landscaping-2-{390,780}.webp",
+   "usedBefore": [
+    "custom.html",
+    "landscapers.html"
+   ],
+   "usedOn": [
+    "custom.html",
+    "landscapers.html"
+   ]
+  },
+  "draft-landscaping-3": {
+   "class": "site",
+   "alt": "The consultation form on a landscaper's ScrollBuilt website, where homeowners become leads",
+   "framed": "draft-landscaping-3-{360,720}.{avif,webp}",
+   "screen": "screen-draft-landscaping-3-{390,780}.webp",
+   "usedBefore": [
+    "landscapers.html"
+   ],
+   "usedOn": [
+    "landscapers.html"
+   ]
+  },
+  "viz-step-1": {
+   "class": "site",
+   "alt": "AI pool visualizer step 1 on a phone: the homeowner adds a photo of their backyard",
+   "framed": "viz-step-1-{360,720}.{avif,webp}",
+   "screen": "screen-viz-step-1-{390,780}.webp",
+   "usedBefore": [
+    "ai-visualizer.html"
+   ],
+   "usedOn": [
+    "ai-visualizer.html"
+   ]
+  },
+  "viz-step-2": {
+   "class": "site",
+   "alt": "AI pool visualizer step 2 on a phone: the homeowner picks a freeform pool, size, finish and a spa",
+   "framed": "viz-step-2-{360,720}.{avif,webp}",
+   "screen": "screen-viz-step-2-{390,780}.webp",
+   "usedBefore": [
+    "ai-visualizer.html"
+   ],
+   "usedOn": [
+    "ai-visualizer.html"
+   ]
+  },
+  "viz-step-3": {
+   "class": "site",
+   "alt": "AI pool visualizer step 3 on a phone: an AI concept of a pool in the homeowner's own backyard, labelled with the builder's name",
+   "framed": "viz-step-3-{360,720}.{avif,webp}",
+   "screen": "screen-viz-step-3-{390,780}.webp",
+   "usedBefore": [
+    "ai-visualizer.html"
+   ],
+   "usedOn": [
+    "ai-visualizer.html"
+   ]
+  },
+  "site-live": {
+   "class": "site",
+   "alt": "A pool builder's live ScrollBuilt website on a phone: the build film opens on the homeowner's backyard as it is today",
+   "framed": "site-live-{360,720}.{avif,webp}",
+   "screen": "screen-site-live-{390,780}.webp",
+   "usedBefore": [],
+   "usedOn": []
+  },
+  "editor-page": {
+   "class": "site",
+   "alt": "The ScrollBuilt editor on a phone: the pool builder's own page, ready to tap and change, with Publish at the top",
+   "framed": "editor-page-{360,720}.{avif,webp}",
+   "screen": "screen-editor-page-{390,780}.webp",
+   "usedBefore": [],
+   "usedOn": [
+    "help/editing-words-and-photos.html",
+    "index.html"
+   ]
+  }
+ },
+ "crops": {
+  "lead-card": {
+   "from": "leads",
+   "class": "admin",
+   "use": "marketing",
+   "alt": "New pool leads in the ScrollBuilt lead inbox: Tom Becker, Erin Walsh and Priya Shah, each marked New with call and text buttons",
+   "files": "crop-lead-card-{1x,2x}.webp",
+   "usedOn": [
+    "index.html",
+    "landscapers.html",
+    "pool-builders.html",
+    "pricing.html",
+    "what-you-get.html"
+   ]
+  },
+  "followup": {
+   "from": "today",
+   "class": "admin",
+   "use": "marketing",
+   "alt": "ScrollBuilt follow-up reminder: Marcus Lee wants a quote for a plunge pool, with Call Marcus and See the job buttons",
+   "files": "crop-followup-{1x,2x}.webp",
+   "usedOn": [
+    "what-you-get.html"
+   ]
+  },
+  "connected": {
+   "from": "domain-connected",
+   "class": "admin",
+   "use": "marketing",
+   "alt": "A contractor's web address in ScrollBuilt marked Connected and set as the main address",
+   "files": "crop-connected-{1x,2x}.webp",
+   "usedOn": [
+    "switching.html",
+    "what-you-get.html"
+   ]
+  },
+  "ai-score": {
+   "from": "ai-report",
+   "class": "admin",
+   "use": "marketing",
+   "alt": "ScrollBuilt AI visibility report: a score of 91 out of 100, up 19 since last month, and an AI assistant naming the business for saltwater pools in Carlsbad",
+   "files": "crop-ai-score-{1x,2x}.webp",
+   "usedOn": [
+    "index.html",
+    "landscapers.html",
+    "pool-builders.html",
+    "what-you-get.html"
+   ]
+  },
+  "proposal-opened": {
+   "from": "proposal-opened",
+   "class": "admin",
+   "use": "marketing",
+   "alt": "A pool proposal for $98,300 marked Opened in ScrollBuilt, with the timeline showing the homeowner opened it just now",
+   "files": "crop-proposal-opened-{1x,2x}.webp",
+   "usedOn": [
+    "index.html",
+    "landscapers.html",
+    "pool-builders.html",
+    "what-you-get.html"
+   ]
+  },
+  "review-request": {
+   "from": "review-request",
+   "class": "admin",
+   "use": "marketing",
+   "alt": "The Google review request email a homeowner gets from a pool builder through ScrollBuilt after the job",
+   "files": "crop-review-request-{1x,2x}.webp",
+   "usedOn": [
+    "what-you-get.html"
+   ]
+  },
+  "chat-answer": {
+   "from": "site-chat",
+   "class": "site",
+   "use": "marketing",
+   "alt": "AI chat on a pool builder's website answering a homeowner's question about a saltwater pool and spa, then taking their number",
+   "files": "crop-chat-answer-{1x,2x}.webp",
+   "usedOn": [
+    "what-you-get.html"
+   ]
+  },
+  "viz-lead": {
+   "from": "lead-visualizer",
+   "class": "admin",
+   "use": "marketing",
+   "alt": "An AI pool visualizer lead in ScrollBuilt: the homeowner's yard photo, the AI concept, their picks and their phone number",
+   "files": "crop-viz-lead-{1x,2x}.webp",
+   "usedOn": [
+    "ai-visualizer.html"
+   ]
+  },
+  "proposal-total": {
+   "from": "proposal",
+   "class": "admin",
+   "use": "marketing",
+   "alt": "A ScrollBuilt proposal page: a freeform pool, raised spa and travertine deck with an estimated total of $98,300",
+   "files": "crop-proposal-total-{1x,2x}.webp",
+   "usedOn": [
+    "custom.html"
+   ]
+  },
+  "switch-paste": {
+   "from": "switch-paste",
+   "class": "admin",
+   "use": "howto",
+   "alt": "Switching to ScrollBuilt: the old site's web address pasted into Moving from another site? Start here",
+   "files": "crop-switch-paste-{1x,2x}.webp",
+   "usedOn": [
+    "switching.html"
+   ]
+  },
+  "address-map": {
+   "from": "address-map",
+   "class": "admin",
+   "use": "howto",
+   "alt": "Switching to ScrollBuilt: each old page address kept or matched to a new page, with Import selected",
+   "files": "crop-address-map-{1x,2x}.webp",
+   "usedOn": [
+    "switching.html"
+   ]
+  },
+  "domain-waiting": {
+   "from": "domain-waiting",
+   "class": "admin",
+   "use": "howto",
+   "alt": "Connecting a web address in ScrollBuilt: Waiting for your change, with the steps still to come",
+   "files": "crop-domain-waiting-{1x,2x}.webp",
+   "usedOn": [
+    "switching.html"
+   ]
+  }
+ }
+}

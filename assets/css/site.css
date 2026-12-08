@@ -579,3 +579,27 @@ html.menu-open .nav .logo{color:var(--ink)!important}
 .ticket .shot.tk{width:min(46vw,220px);justify-self:center}
 .shot-strip{display:flex;gap:clamp(10px,3vw,28px);justify-content:center;margin-top:32px}.shot-strip .shot{width:min(28vw,170px)}
 @media (max-width:520px){.sec .ctas .btn{width:100%}}
+/* D166: legible detail crops on marketing pages; full admin screens on how-to pages */
+.crop{margin:0;max-width:100%}
+.crop img{display:block;max-width:100%;height:auto;background:#fff;border:1px solid var(--rule);border-radius:12px;box-shadow:0 10px 28px rgba(18,20,23,.1)}
+.howto{margin:22px 0;max-width:390px}
+.howto a{display:block}
+.howto img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--rule);border-radius:14px}
+.howto figcaption{margin-top:10px;font-size:15px;line-height:1.45;color:var(--grey)}
+.howto-tap{white-space:nowrap}
+@media (max-width:430px){.howto{margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);max-width:none!important;width:100vw}
+ .howto img{border-radius:0;border-left:0;border-right:0}.howto figcaption{padding:0 16px}}
+.why .c .crop.big{margin:18px 0 8px}
+.tl.shots.three{grid-template-columns:repeat(3,1fr)}
+@media (max-width:520px){.tl.shots.three{column-gap:10px}.tl.shots.three h3{font-size:16px}.tl.shots.three p{font-size:14px}}
+.frow:has(>.crop){grid-template-columns:1fr;gap:14px}
+.frow>.crop img{margin:0}
+@media (min-width:900px){.frow:has(>.crop){grid-template-columns:minmax(0,360px) 1fr;gap:48px}.frow:nth-child(even):has(>.crop){grid-template-columns:1fr minmax(0,360px)}}
+.final-cta.product .crop.final{order:3;margin-top:8px;text-align:left;color:var(--ink)}
+@media (min-width:900px){.final-cta.product .crop.final{grid-column:2;grid-row:1/span 4;order:0}}
+.pr-pic{margin-top:28px;display:flex;justify-content:center}
+.pr-viz{margin:28px auto 0;max-width:560px}.pr-viz img{display:block;width:100%;height:auto;border-radius:var(--r)}.pr-viz figcaption{margin-top:8px;font-size:14px;color:var(--grey)}
+.howto-steps{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:36px;max-width:760px}
+.howto-steps h3{font-size:22px;line-height:1.25}.howto-steps p{margin-top:6px;color:var(--grey);font-size:17px}
+.howto-steps .howto{margin-top:14px}.howto figcaption:empty{display:none}
+.howto figcaption .howto-tap:only-child{display:inline}
