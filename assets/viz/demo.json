@@ -1,0 +1,114 @@
+[
+ {
+  "trade": "pools",
+  "tab": "Pools",
+  "before": "assets/viz/pools/before.webp",
+  "beforeAlt": "Sample backyard photo: a bare desert backyard with a block wall",
+  "afterAlt": "Sample AI concept of a pool in the same backyard",
+  "chips": [
+   {
+    "key": "shape",
+    "label": "Shape",
+    "choices": [
+     {
+      "value": "rectangle",
+      "label": "Rectangle",
+      "lead": "Rectangle pool"
+     },
+     {
+      "value": "freeform",
+      "label": "Freeform",
+      "lead": "Freeform pool"
+     }
+    ]
+   },
+   {
+    "key": "spa",
+    "label": "Spa",
+    "choices": [
+     {
+      "value": "no",
+      "label": "No spa",
+      "lead": ""
+     },
+     {
+      "value": "yes",
+      "label": "Spa",
+      "lead": "spa"
+     }
+    ]
+   }
+  ],
+  "images": {
+   "rectangle-no": "assets/viz/pools/rectangle-no.webp",
+   "rectangle-yes": "assets/viz/pools/rectangle-yes.webp",
+   "freeform-no": "assets/viz/pools/freeform-no.webp",
+   "freeform-yes": "assets/viz/pools/freeform-yes.webp"
+  },
+  "lead": {
+   "person": "Maria R.",
+   "city": "Henderson",
+   "fixed": [
+    "travertine deck"
+   ],
+   "photo": "backyard photo attached",
+   "note": "Call me after 5"
+  }
+ },
+ {
+  "trade": "landscaping",
+  "tab": "Yards",
+  "before": "assets/viz/landscaping/before.webp",
+  "beforeAlt": "Sample yard photo: the back of a two-storey house with a patchy lawn",
+  "afterAlt": "Sample AI concept of the same yard, landscaped",
+  "chips": [
+   {
+    "key": "ground",
+    "label": "Ground",
+    "choices": [
+     {
+      "value": "pavers",
+      "label": "Pavers",
+      "lead": "Paver patio · natural grass"
+     },
+     {
+      "value": "turf",
+      "label": "Turf",
+      "lead": "Flagstone patio · artificial turf"
+     }
+    ]
+   },
+   {
+    "key": "fire",
+    "label": "Fire pit",
+    "choices": [
+     {
+      "value": "no",
+      "label": "No fire pit",
+      "lead": ""
+     },
+     {
+      "value": "yes",
+      "label": "Fire pit",
+      "lead": "fire pit"
+     }
+    ]
+   }
+  ],
+  "images": {
+   "pavers-no": "assets/viz/landscaping/pavers-no.webp",
+   "pavers-yes": "assets/viz/landscaping/pavers-yes.webp",
+   "turf-no": "assets/viz/landscaping/turf-no.webp",
+   "turf-yes": "assets/viz/landscaping/turf-yes.webp"
+  },
+  "lead": {
+   "person": "Daniel K.",
+   "city": "Gilbert",
+   "fixed": [
+    "desert planting"
+   ],
+   "photo": "yard photo attached",
+   "note": "Weekends are best"
+  }
+ }
+]
