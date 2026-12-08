@@ -68,12 +68,12 @@
     "choices": [
      {
       "value": "pavers",
-      "label": "Pavers",
+      "label": "Pavers + grass",
       "lead": "Paver patio · natural grass"
      },
      {
       "value": "turf",
-      "label": "Turf",
+      "label": "Flagstone + turf",
       "lead": "Flagstone patio · artificial turf"
      }
     ]
