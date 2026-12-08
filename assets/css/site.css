@@ -565,3 +565,43 @@ html.menu-open .nav .logo{color:var(--ink)!important}
 @media (max-width:520px){.vz-go .btn{width:100%}}
 .vz-crumbs{font-size:14px;color:var(--grey);margin-bottom:18px}.vz-crumbs a{text-decoration:underline;text-underline-offset:3px}
 .answer{max-width:46em;color:var(--ink)}
+
+/* Product screenshots (D165): real app screens in a phone outline, from tools/product-shots. */
+.shot{margin:0}
+.shot img{display:block;width:100%;height:auto;filter:drop-shadow(0 12px 24px rgba(18,20,23,.16))}
+.why .c .shot.col{max-width:210px;margin:18px 0 6px}
+.tl.shots .shot{max-width:190px;margin:14px 0 4px}
+@media (max-width:520px){.why .c .shot.col{max-width:180px}.tl.shots .shot{max-width:170px}}
+.chapter .strip{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;margin:14px 0 0;padding:0;font-size:16px;font-weight:500}
+.chapter .strip li:before{content:"";display:inline-block;width:7px;height:7px;border-radius:2px;background:var(--brand);margin-right:8px;vertical-align:2px}
+.final-cta.product .wrap{display:grid;gap:28px;justify-items:center}
+.final-cta.product .shot.final{order:3;width:min(56vw,260px);margin-top:8px}
+@media (min-width:900px){.final-cta.product .wrap{grid-template-columns:1fr auto;justify-items:start;text-align:left;align-items:center}
+ .final-cta.product .wrap>*:not(.shot){grid-column:1}.final-cta.product .h1,.final-cta.product .lede{margin-left:0;margin-right:0}.final-cta.product .shot.final{grid-column:2;grid-row:1/span 4;order:0}}
+@media (max-width:520px){
+ .tl.shots{grid-template-columns:1fr 1fr;column-gap:16px;row-gap:28px}
+ .tl.shots .s{padding:0}.tl.shots .s:before,.tl.shots .s:after{display:none}
+ .tl.shots h3{font-size:18px}.tl.shots p{font-size:15px}.tl.shots .shot{max-width:none;width:100%}
+ .why .c:has(.shot.col){display:grid;grid-template-columns:1fr 128px;column-gap:16px;align-items:start}
+ .why .c:has(.shot.col)>*{grid-column:1}.why .c .shot.col{grid-column:2;grid-row:1/span 3;max-width:none;margin:0}}
+.why li:has(.soon){display:block}.why li .soon{display:block;margin-top:4px}
+.frows{display:grid;gap:40px;margin-top:36px;max-width:880px}
+.frow{display:grid;grid-template-columns:132px 1fr;gap:20px;align-items:center}
+.frow .shot{width:100%}
+.frow h3{font-size:20px;line-height:1.25;margin:0 0 6px}
+.frow p{margin:0;color:var(--grey);font-size:16px;line-height:1.5}
+.frow p.soon{margin-top:8px;font-size:14px}
+@media (min-width:900px){.frows{gap:56px;margin-left:auto;margin-right:auto}
+ .frow{grid-template-columns:240px 1fr;gap:56px}
+ .frow:nth-child(even){grid-template-columns:1fr 240px}.frow:nth-child(even) .shot{order:2}
+ .frow h3{font-size:26px}.frow p{font-size:18px}}
+.frow p a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.cmp-more{margin-top:20px}
+.cmp-more>summary{cursor:pointer;font-weight:600;font-size:17px;text-decoration:underline;text-underline-offset:4px;list-style:none}
+.cmp-more>summary::-webkit-details-marker{display:none}
+.cmp-more>summary:after{content:" +"}.cmp-more[open]>summary:after{content:" −"}
+.cmp-more .cmp-wrap{margin-top:16px}
+.faq-group{font-size:22px;line-height:1.25;margin:44px 0 0}
+.faq-group+.faq{margin-top:12px}
+.ticket .shot.tk{width:min(46vw,220px);justify-self:center}
+.shot-strip{display:flex;gap:clamp(10px,3vw,28px);justify-content:center;margin-top:32px}.shot-strip .shot{width:min(28vw,170px)}
