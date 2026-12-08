@@ -5,7 +5,7 @@
 ## Prices
 - $249 a month billed yearly ($2,988 up front), or $299 month to month. No setup fee.
 - The annual plan protects a territory: ScrollBuilt won't build a site for another company in the same trade located in your ZIP codes (up to five) for that year.
-- Add-ons: Care $99 a month (unlimited small changes made by a person), AI visualizer $49 a month for any trade (a homeowner uploads a yard photo and gets an AI concept of a pool or new landscaping in their own yard in about a minute; every design is a lead with the photo and options; up to 100 designs a month; included in custom builds), social posting $29 a month, extra protected territory $99 a month (annual plan).
+- Add-ons: Care $99 a month (unlimited small changes made by a person), AI visualizer $49 a month for any trade (a homeowner uploads a yard photo and gets an AI concept of a pool or new landscaping in their own yard in about a minute; the first design is free for the homeowner, and once they leave their details the contractor gets a lead with the photo and options; up to 100 designs a month; included in custom builds), social posting $29 a month, extra protected territory $99 a month (annual plan).
 - Custom builds (https://scrollbuilt.com/custom.html): $1,500 or $2,000 setup, then $599 a month on a 12-month term. After the first year, you move to the standard plan with the add-ons you use (for a pool builder, $447 a month, or $397 billed yearly). Or download your site and take it with you.
 
 ## What is included
@@ -23,7 +23,8 @@
 - [What you get](https://scrollbuilt.com/what-you-get.html)
 - [FAQ](https://scrollbuilt.com/faq.html)
 - [Help for customers](https://scrollbuilt.com/help/)
-- [The AI visualizer](https://scrollbuilt.com/help/ai-visualizer.html)
+- [AI visualizer for contractor websites: pools and backyards](https://scrollbuilt.com/ai-visualizer.html): the AI pool visualizer and AI backyard visualizer on a ScrollBuilt site, with samples, price and FAQ
+- [The AI visualizer (help for customers)](https://scrollbuilt.com/help/ai-visualizer.html)
 - [Guides](https://scrollbuilt.com/guides/)
 - [How homeowners use ChatGPT to find contractors](https://scrollbuilt.com/guides/show-up-in-chatgpt.html)
 - [AI pool design and AI backyard design: how homeowners use visualizers](https://scrollbuilt.com/guides/ai-pool-and-backyard-design.html)
