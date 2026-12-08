@@ -449,7 +449,6 @@ html.menu-open .nav .logo{color:var(--ink)!important}
 .thread .me>span:not(.vh){background:var(--brand);color:var(--ink);border-bottom-right-radius:5px}
 .thread .sb{align-self:flex-start}
 .thread .sb>span:not(.vh){background:var(--paper-2);color:var(--ink);border:1px solid var(--rule);border-bottom-left-radius:5px}
-.thread .gap{margin-top:14px}
 .thread img{width:150px;height:112px;object-fit:cover;border-radius:14px;display:block}
 .phone-fig figcaption{margin-top:14px;text-align:center;font-size:14px;color:var(--grey)}
 @media (min-width:900px){.split{grid-template-columns:1fr minmax(0,340px)}}
@@ -542,9 +541,8 @@ html.menu-open .nav .logo{color:var(--ink)!important}
 /* Product screenshots (D165): real app screens in a phone outline, from tools/product-shots. */
 .shot{margin:0}
 .shot img{display:block;width:100%;height:auto;filter:drop-shadow(0 12px 24px rgba(18,20,23,.16))}
-.why .c .shot.col{max-width:210px;margin:18px 0 6px}
 .tl.shots .shot{max-width:190px;margin:14px 0 4px}
-@media (max-width:520px){.why .c .shot.col{max-width:180px}.tl.shots .shot{max-width:170px}}
+@media (max-width:520px){.tl.shots .shot{max-width:170px}}
 .chapter .strip{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;margin:14px 0 0;padding:0;font-size:16px;font-weight:500}
 .chapter .strip li:before{content:"";display:inline-block;width:7px;height:7px;border-radius:2px;background:var(--brand);margin-right:8px;vertical-align:2px}
 .final-cta.product .wrap{display:grid;gap:28px;justify-items:center}
@@ -555,8 +553,7 @@ html.menu-open .nav .logo{color:var(--ink)!important}
  .tl.shots{grid-template-columns:1fr 1fr;column-gap:16px;row-gap:28px}
  .tl.shots .s{padding:0}.tl.shots .s:before,.tl.shots .s:after{display:none}
  .tl.shots h3{font-size:18px}.tl.shots p{font-size:15px}.tl.shots .shot{max-width:none;width:100%}
- .why .c:has(.shot.col){display:grid;grid-template-columns:1fr 128px;column-gap:16px;align-items:start}
- .why .c:has(.shot.col)>*{grid-column:1}.why .c .shot.col{grid-column:2;grid-row:1/span 3;max-width:none;margin:0}}
+}
 .why li:has(.soon){display:block}.why li .soon{display:block;margin-top:4px}
 .frows{display:grid;gap:40px;margin-top:36px;max-width:880px}
 .frow{display:grid;grid-template-columns:132px 1fr;gap:20px;align-items:center}
@@ -577,7 +574,6 @@ html.menu-open .nav .logo{color:var(--ink)!important}
 .faq-group{font-size:22px;line-height:1.25;margin:44px 0 0}
 .faq-group+.faq{margin-top:12px}
 .ticket .shot.tk{width:min(46vw,220px);justify-self:center}
-.shot-strip{display:flex;gap:clamp(10px,3vw,28px);justify-content:center;margin-top:32px}.shot-strip .shot{width:min(28vw,170px)}
 @media (max-width:520px){.sec .ctas .btn{width:100%}}
 /* D166: legible detail crops on marketing pages; full admin screens on how-to pages */
 .crop{margin:0;max-width:100%}
