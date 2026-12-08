@@ -180,8 +180,6 @@ em{font-style:normal}
 .tl p{font-size:16px;color:var(--grey);margin-top:8px;max-width:30em}
 .alt .tl:before{background:#cfcdc5}
 .alt .tl .s:before{background:var(--paper-2)}.alt .tl .s:last-child:before{background:var(--ink)}
-.alt .tl .you{background:var(--paper);border-color:#cfcdc5}
-.tl .you{display:inline-block;margin-top:14px;font-size:14px;font-weight:500;line-height:1.3;background:var(--paper-2);border:1px solid var(--rule);padding:5px 10px;border-radius:3px;color:var(--ink)}
 @media (max-width:900px){.tl{grid-template-columns:1fr 1fr;row-gap:40px}.tl:before{display:none}}
 @media (max-width:520px){.tl{grid-template-columns:1fr;row-gap:0}
  .tl .s{padding:0 0 32px 34px}.tl .s:last-child{padding-bottom:0}
@@ -228,9 +226,6 @@ em{font-style:normal}
 .faq details[open] summary:after{transform:rotate(0)}
 .faq p{padding:0 0 24px;color:var(--grey);max-width:min(38em,100%);font-size:16px}
 @media (min-width:700px){.faq summary{font-size:22px;letter-spacing:-.015em;min-height:72px}.faq p{font-size:18px}}
-.faq.pieces{margin-top:32px}
-.faq.pieces .cmp-wrap{margin-top:0}
-.faq.pieces .cmp-fine{margin-top:16px;font-size:14px;max-width:46em}
 
 /* comparison table */
 .cmp-wrap{margin-top:40px;max-width:100%;background:var(--card);border:1px solid var(--rule);border-radius:var(--r);overflow:hidden;container-type:inline-size}
@@ -425,14 +420,6 @@ html.menu-open .nav .logo{color:var(--ink)!important}
 .plan .btns{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}
 .plan .btns .btn{margin-top:0}
 .plan.lead .btn-ghost:hover{background:rgba(18,20,23,.08)}
-.addons{display:grid;gap:16px;margin-top:40px}
-.addon{background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:24px;min-width:0}
-.addon h3{font-size:22px;font-weight:600;line-height:1.2;letter-spacing:-.015em}
-.addon .amt{margin-top:10px;font-weight:600;font-size:34px;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.addon .amt span{font-size:16px;font-weight:500;letter-spacing:0;color:var(--grey)}
-.addon p{margin-top:12px;font-size:16px;color:var(--grey)}
-@media (min-width:700px){.addons{grid-template-columns:1fr 1fr}}
-@media (min-width:1100px){.addons{grid-template-columns:repeat(4,1fr)}}
 .cmp .sub{display:block;margin-top:2px;font-weight:400;font-size:15px;color:var(--grey)}
 .why.feat .c h3{margin-top:0}
 .after-note+.after-note{margin-top:8px}
