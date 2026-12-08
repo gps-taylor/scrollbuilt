@@ -64,11 +64,36 @@
       const r = build.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight) { draw(cur); ui(cur); } requestAnimationFrame(loop); })();
   }
 
-  // ===== phone menu: close on a tap outside it, on Escape, or after choosing a page =====
-  const mnav = $('.mnav');
-  if (mnav) {
-    document.addEventListener('click', e => { if (mnav.open && (!mnav.contains(e.target) || e.target.closest('.mnav a'))) mnav.open = false; });
-    document.addEventListener('keydown', e => { if (e.key === 'Escape' && mnav.open) { mnav.open = false; $('summary', mnav).focus(); } });
+  // ===== phone menu (D162): full-screen sheet; focus stays inside; Escape or the X closes it =====
+  const mbtn = $('.mbtn'), mnav = $('#mnav');
+  if (mbtn && mnav) {
+    let open = false;
+    const stops = () => [mbtn, ...$$('a', mnav)];
+    // Everything but the header (which holds the X) and the sheet is out of reach while it is open.
+    const behind = () => [...document.body.children].filter(el => el !== mnav && !el.contains(mbtn) && el.tagName !== 'SCRIPT');
+    const set = (v, refocus = true) => {
+      open = v;
+      mbtn.setAttribute('aria-expanded', String(v));
+      mbtn.setAttribute('aria-label', v ? 'Close menu' : 'Open menu');
+      document.documentElement.classList.toggle('menu-open', v);
+      mnav.classList.toggle('open', v);
+      behind().forEach(el => { el.inert = v; });
+      if (v) { $('nav', mnav).scrollTop = 0; requestAnimationFrame(() => $('a', mnav).focus({ preventScroll: true })); }
+      else if (refocus) mbtn.focus({ preventScroll: true });
+    };
+    mbtn.addEventListener('click', () => set(!open));
+    document.addEventListener('keydown', e => {
+      if (!open) return;
+      if (e.key === 'Escape') { e.preventDefault(); set(false); return; }
+      if (e.key !== 'Tab') return;
+      const f = stops(), i = f.indexOf(document.activeElement);
+      if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); }
+      else if (!e.shiftKey && (i === f.length - 1 || i < 0)) { e.preventDefault(); f[0].focus(); }
+    });
+    // Choosing a page closes the sheet (it matters for links to a part of the same page).
+    mnav.addEventListener('click', e => { if (e.target.closest('a')) set(false, false); });
+    // Turning a tablet to a width with the desktop menu closes it.
+    matchMedia('(min-width:981px)').addEventListener('change', m => { if (m.matches && open) set(false, false); });
   }
 
   // ===== one-more-job calculator =====

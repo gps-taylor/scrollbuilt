@@ -397,21 +397,42 @@ footer .legal{margin-top:28px;padding-top:20px;border-top:1px solid var(--rule-d
 .sec .ctas{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
 .nav-r{display:flex;align-items:center;gap:8px}
 .menu a[aria-current=page]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
-.mnav{display:none;position:relative}
-.mnav summary{list-style:none;cursor:pointer;width:48px;height:48px;border-radius:5px;display:grid;place-items:center;box-shadow:inset 0 0 0 2px currentColor}
-.mnav summary::-webkit-details-marker{display:none}
-.mnav summary span{display:block;width:18px;height:14px;font-size:0;line-height:0;background:linear-gradient(currentColor,currentColor) 0 0/100% 2px no-repeat,linear-gradient(currentColor,currentColor) 0 50%/100% 2px no-repeat,linear-gradient(currentColor,currentColor) 0 100%/100% 2px no-repeat}
-.mnav ul{position:absolute;right:0;top:calc(100% + 10px);min-width:230px;list-style:none;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:var(--r);box-shadow:0 12px 32px rgba(18,20,23,.22);padding:8px}
-.mnav a{display:flex;align-items:center;min-height:46px;padding:0 14px;font-size:16px;font-weight:500;border-radius:4px}
-.mnav a:hover,.mnav a[aria-current=page]{background:var(--paper-2)}
-/* Log in and Get started: in the phone menu, and "Log in" beside the button on wider screens */
-.mnav ul{max-height:calc(100vh - 96px);overflow:auto}
-.mnav li.mnav-sep{border-top:1px solid var(--rule);margin-top:6px;padding-top:6px}
-.mnav a.mnav-go{margin-top:6px;background:var(--brand);color:var(--ink);font-weight:600}
-.mnav a.mnav-go:hover{background:var(--brand);filter:brightness(1.05)}
+/* Phone menu (D162): a full-screen paper sheet under the header, below 981px (where the desktop menu
+   hides). The menu button becomes an X in the same place; links in 28px type, one per row; Log in and
+   Get started pinned at the bottom. Script: site.js ("phone menu"). */
+.mbtn{display:none;position:relative;width:48px;height:48px;border:0;border-radius:5px;background:transparent;color:inherit;cursor:pointer;box-shadow:inset 0 0 0 2px currentColor}
+.mbtn span,.mbtn span:before,.mbtn span:after{position:absolute;left:15px;width:18px;height:2px;background:currentColor;transition:transform .25s ease,opacity .2s ease,top .25s ease}
+.mbtn span{top:23px}
+.mbtn span:before,.mbtn span:after{content:"";left:0}
+.mbtn span:before{top:-6px}
+.mbtn span:after{top:6px}
+.mbtn[aria-expanded=true] span{background:transparent}
+.mbtn[aria-expanded=true] span:before{top:0;transform:rotate(45deg)}
+.mbtn[aria-expanded=true] span:after{top:0;transform:rotate(-45deg)}
+.mbtn:focus-visible,.mnav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.mnav{position:fixed;inset:0;z-index:79;display:flex;flex-direction:column;padding-top:65px;background:var(--paper);color:var(--ink);
+  visibility:hidden;opacity:0;transform:translateY(-12px);transition:opacity .25s ease,transform .25s ease,visibility 0s linear .25s;overscroll-behavior:contain}
+.mnav.open{visibility:visible;opacity:1;transform:none;transition:opacity .25s ease,transform .25s ease,visibility 0s}
+.mnav nav{flex:1;overflow-y:auto;padding:8px 24px 16px}
+.mnav ul{list-style:none;max-width:560px}
+.mnav li{border-bottom:1px solid var(--rule);opacity:0;transform:translateY(-8px);transition:opacity .2s ease,transform .2s ease}
+.mnav.open li{opacity:1;transform:none}
+.mnav.open li:nth-child(2){transition-delay:30ms}.mnav.open li:nth-child(3){transition-delay:60ms}.mnav.open li:nth-child(4){transition-delay:90ms}
+.mnav.open li:nth-child(5){transition-delay:120ms}.mnav.open li:nth-child(6){transition-delay:150ms}.mnav.open li:nth-child(7){transition-delay:180ms}.mnav.open li:nth-child(8){transition-delay:210ms}
+.mnav nav a{display:flex;align-items:center;gap:12px;min-height:64px;font-size:28px;font-weight:600;line-height:1.15;letter-spacing:-.01em}
+.mnav nav a[aria-current]:before{content:"";flex:0 0 auto;width:8px;height:8px;border-radius:50%;background:var(--brand)}
+.mnav-ctas{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:16px 24px max(20px,env(safe-area-inset-bottom));border-top:1px solid var(--rule);background:var(--paper)}
+.mnav-ctas .btn{width:100%}
+.mnav-login{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.mnav-login:hover{background:var(--paper-2)}
+html.menu-open,html.menu-open body{overflow:hidden}
+html.menu-open .nav{background:var(--paper);color:var(--ink);border-color:var(--rule);backdrop-filter:none}
+html.menu-open .nav .logo{color:var(--ink)!important}
 .nav-login{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font-weight:500}
 .nav-login:hover{text-decoration:underline;text-underline-offset:6px}
-@media (max-width:980px){.mnav{display:block}.nav-login{display:none}}
+@media (max-width:980px){.mbtn{display:block}.nav-login{display:none}}
+@media (min-width:981px){.mnav{display:none}}
+@media (prefers-reduced-motion:reduce){.mnav,.mnav.open,.mnav li,.mbtn span,.mbtn span:before,.mbtn span:after{transition:none;transform:none}}
 .plans.one{max-width:760px}
 @media (min-width:900px){.plans.one{grid-template-columns:1fr}}
 .plan .btns{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}
