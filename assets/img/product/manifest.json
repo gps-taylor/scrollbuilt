@@ -410,7 +410,7 @@
    "from": "ai-report",
    "class": "admin",
    "use": "marketing",
-   "alt": "ScrollBuilt AI visibility report: a score of 91 out of 100, up 19 since last month, and an AI assistant naming the business for saltwater pools in Carlsbad",
+   "alt": "ScrollBuilt AI visibility report: a score of 91 out of 100, up 19 since last month, and an AI assistant that named the business when asked who builds saltwater pools in Carlsbad",
    "files": "crop-ai-score-{1x,2x}.webp",
    "usedOn": [
     "index.html",
@@ -423,7 +423,7 @@
    "from": "proposal-opened",
    "class": "admin",
    "use": "marketing",
-   "alt": "A pool proposal for $98,300 marked Opened in ScrollBuilt, with the timeline showing the homeowner opened it just now",
+   "alt": "A pool proposal for $98,300 in ScrollBuilt, marked Opened once the homeowner opened it",
    "files": "crop-proposal-opened-{1x,2x}.webp",
    "usedOn": [
     "index.html",
