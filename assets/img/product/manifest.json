@@ -5,7 +5,7 @@
    "class": "admin",
    "alt": "ScrollBuilt Today screen on a phone: follow up with a pool lead today and who to call back",
    "framed": "today-{360,720}.{avif,webp}",
-   "screen": "screen-today-{390,780}.webp",
+   "screen": "screen-today-{366,732}.webp",
    "usedBefore": [
     "faq.html",
     "index.html",
@@ -21,7 +21,7 @@
    "class": "admin",
    "alt": "ScrollBuilt Today screen on a phone with this week's visits, leads and calls, and the AI visibility score",
    "framed": "today-week-{360,720}.{avif,webp}",
-   "screen": "screen-today-week-{390,780}.webp",
+   "screen": "screen-today-week-{366,732}.webp",
    "usedBefore": [],
    "usedOn": []
   },
@@ -29,7 +29,7 @@
    "class": "admin",
    "alt": "ScrollBuilt lead inbox on a phone showing new pool leads from the website form, chat and AI visualizer",
    "framed": "leads-{360,720}.{avif,webp}",
-   "screen": "screen-leads-{390,780}.webp",
+   "screen": "screen-leads-{366,732}.webp",
    "usedBefore": [
     "index.html",
     "landscapers.html",
@@ -46,7 +46,7 @@
    "class": "admin",
    "alt": "A new pool lead from the website form in ScrollBuilt, with Call, Text and Email buttons",
    "framed": "lead-form-{360,720}.{avif,webp}",
-   "screen": "screen-lead-form-{390,780}.webp",
+   "screen": "screen-lead-form-{366,732}.webp",
    "usedBefore": [
     "what-you-get.html"
    ],
@@ -58,7 +58,7 @@
    "class": "admin",
    "alt": "ScrollBuilt website chat inbox on a phone: the AI assistant answering a homeowner about a saltwater pool",
    "framed": "chat-inbox-{360,720}.{avif,webp}",
-   "screen": "screen-chat-inbox-{390,780}.webp",
+   "screen": "screen-chat-inbox-{366,732}.webp",
    "usedBefore": [],
    "usedOn": [
     "help/leads-and-follow-ups.html"
@@ -68,7 +68,7 @@
    "class": "admin",
    "alt": "An AI pool visualizer request in ScrollBuilt with the homeowner's yard photo, the AI concept and their picks",
    "framed": "lead-visualizer-{360,720}.{avif,webp}",
-   "screen": "screen-lead-visualizer-{390,780}.webp",
+   "screen": "screen-lead-visualizer-{366,732}.webp",
    "usedBefore": [
     "ai-visualizer.html",
     "pricing.html"
@@ -81,7 +81,7 @@
    "class": "site",
    "alt": "AI website chat on a pool builder's site answering a homeowner's question about a saltwater pool and spa",
    "framed": "site-chat-{360,720}.{avif,webp}",
-   "screen": "screen-site-chat-{390,780}.webp",
+   "screen": "screen-site-chat-{366,732}.webp",
    "usedBefore": [
     "what-you-get.html"
    ],
@@ -93,7 +93,7 @@
    "class": "admin",
    "alt": "A ScrollBuilt proposal page on a phone: freeform pool and spa with prices and an estimated total",
    "framed": "proposal-{360,720}.{avif,webp}",
-   "screen": "screen-proposal-{390,780}.webp",
+   "screen": "screen-proposal-{366,732}.webp",
    "usedBefore": [
     "custom.html"
    ],
@@ -105,7 +105,7 @@
    "class": "admin",
    "alt": "A pool lead in ScrollBuilt showing that the homeowner opened the proposal",
    "framed": "proposal-opened-{360,720}.{avif,webp}",
-   "screen": "screen-proposal-opened-{390,780}.webp",
+   "screen": "screen-proposal-opened-{366,732}.webp",
    "usedBefore": [
     "index.html",
     "landscapers.html",
@@ -120,7 +120,7 @@
    "class": "admin",
    "alt": "A Google review request email sent by ScrollBuilt for a pool builder after a finished job",
    "framed": "review-request-{360,720}.{avif,webp}",
-   "screen": "screen-review-request-{390,780}.webp",
+   "screen": "screen-review-request-{366,732}.webp",
    "usedBefore": [
     "what-you-get.html"
    ],
@@ -132,7 +132,7 @@
    "class": "admin",
    "alt": "ScrollBuilt monthly AI visibility report on a phone: score, what an AI assistant said and the checks",
    "framed": "ai-report-{360,720}.{avif,webp}",
-   "screen": "screen-ai-report-{390,780}.webp",
+   "screen": "screen-ai-report-{366,732}.webp",
    "usedBefore": [
     "index.html",
     "landscapers.html",
@@ -148,7 +148,7 @@
    "class": "admin",
    "alt": "Switching to ScrollBuilt: the map from old website addresses to the new pages, with redirects",
    "framed": "address-map-{360,720}.{avif,webp}",
-   "screen": "screen-address-map-{390,780}.webp",
+   "screen": "screen-address-map-{366,732}.webp",
    "usedBefore": [
     "pricing.html",
     "switching.html",
@@ -163,7 +163,7 @@
    "class": "admin",
    "alt": "Switching to ScrollBuilt on a phone: paste your current web address to bring over your old site",
    "framed": "switch-paste-{360,720}.{avif,webp}",
-   "screen": "screen-switch-paste-{390,780}.webp",
+   "screen": "screen-switch-paste-{366,732}.webp",
    "usedBefore": [
     "switching.html"
    ],
@@ -176,7 +176,7 @@
    "class": "admin",
    "alt": "Connecting a web address in ScrollBuilt: waiting for your change at the domain registrar",
    "framed": "domain-waiting-{360,720}.{avif,webp}",
-   "screen": "screen-domain-waiting-{390,780}.webp",
+   "screen": "screen-domain-waiting-{366,732}.webp",
    "usedBefore": [
     "switching.html"
    ],
@@ -189,7 +189,7 @@
    "class": "admin",
    "alt": "A web address connected to a ScrollBuilt site and set as the main address",
    "framed": "domain-connected-{360,720}.{avif,webp}",
-   "screen": "screen-domain-connected-{390,780}.webp",
+   "screen": "screen-domain-connected-{366,732}.webp",
    "usedBefore": [
     "index.html",
     "pricing.html",
@@ -204,7 +204,7 @@
    "class": "site",
    "alt": "Editing a heading on the ScrollBuilt editor on a phone",
    "framed": "editor-text-{360,720}.{avif,webp}",
-   "screen": "screen-editor-text-{390,780}.webp",
+   "screen": "screen-editor-text-{366,732}.webp",
    "usedBefore": [],
    "usedOn": [
     "help/editing-words-and-photos.html"
@@ -214,7 +214,7 @@
    "class": "admin",
    "alt": "Ask AI in the ScrollBuilt editor: a plain-words request and the change it suggests, ready to apply",
    "framed": "ask-ai-{360,720}.{avif,webp}",
-   "screen": "screen-ask-ai-{390,780}.webp",
+   "screen": "screen-ask-ai-{366,732}.webp",
    "usedBefore": [
     "index.html",
     "pricing.html"
@@ -227,7 +227,7 @@
    "class": "site",
    "alt": "A pool builder's draft website appearing in ScrollBuilt with the business name on it",
    "framed": "start-draft-{360,720}.{avif,webp}",
-   "screen": "screen-start-draft-{390,780}.webp",
+   "screen": "screen-start-draft-{366,732}.webp",
    "usedBefore": [
     "index.html",
     "what-you-get.html"
@@ -242,7 +242,7 @@
    "class": "site",
    "alt": "A pool builder's new website from ScrollBuilt on a phone: the scroll film of a backyard becoming a pool",
    "framed": "draft-pools-1-{360,720}.{avif,webp}",
-   "screen": "screen-draft-pools-1-{390,780}.webp",
+   "screen": "screen-draft-pools-1-{366,732}.webp",
    "usedBefore": [
     "pool-builders.html",
     "what-you-get.html"
@@ -256,7 +256,7 @@
    "class": "site",
    "alt": "A pool builder's ScrollBuilt website on a phone explaining each step of the pool build",
    "framed": "draft-pools-2-{360,720}.{avif,webp}",
-   "screen": "screen-draft-pools-2-{390,780}.webp",
+   "screen": "screen-draft-pools-2-{366,732}.webp",
    "usedBefore": [
     "pool-builders.html"
    ],
@@ -268,7 +268,7 @@
    "class": "site",
    "alt": "The design consult form on a pool builder's ScrollBuilt website, where homeowners become leads",
    "framed": "draft-pools-3-{360,720}.{avif,webp}",
-   "screen": "screen-draft-pools-3-{390,780}.webp",
+   "screen": "screen-draft-pools-3-{366,732}.webp",
    "usedBefore": [
     "pool-builders.html"
    ],
@@ -280,7 +280,7 @@
    "class": "site",
    "alt": "A landscaper's new website from ScrollBuilt on a phone: the scroll film of a bare lot becoming a finished yard",
    "framed": "draft-landscaping-1-{360,720}.{avif,webp}",
-   "screen": "screen-draft-landscaping-1-{390,780}.webp",
+   "screen": "screen-draft-landscaping-1-{366,732}.webp",
    "usedBefore": [
     "landscapers.html"
    ],
@@ -292,7 +292,7 @@
    "class": "site",
    "alt": "A landscaper's ScrollBuilt website on a phone showing landscape design, hardscape, outdoor living and planting",
    "framed": "draft-landscaping-2-{360,720}.{avif,webp}",
-   "screen": "screen-draft-landscaping-2-{390,780}.webp",
+   "screen": "screen-draft-landscaping-2-{366,732}.webp",
    "usedBefore": [
     "custom.html",
     "landscapers.html"
@@ -306,7 +306,7 @@
    "class": "site",
    "alt": "The consultation form on a landscaper's ScrollBuilt website, where homeowners become leads",
    "framed": "draft-landscaping-3-{360,720}.{avif,webp}",
-   "screen": "screen-draft-landscaping-3-{390,780}.webp",
+   "screen": "screen-draft-landscaping-3-{366,732}.webp",
    "usedBefore": [
     "landscapers.html"
    ],
@@ -318,7 +318,7 @@
    "class": "site",
    "alt": "AI pool visualizer step 1 on a phone: the homeowner adds a photo of their backyard",
    "framed": "viz-step-1-{360,720}.{avif,webp}",
-   "screen": "screen-viz-step-1-{390,780}.webp",
+   "screen": "screen-viz-step-1-{366,732}.webp",
    "usedBefore": [
     "ai-visualizer.html"
    ],
@@ -330,7 +330,7 @@
    "class": "site",
    "alt": "AI pool visualizer step 2 on a phone: the homeowner picks a freeform pool, size, finish and a spa",
    "framed": "viz-step-2-{360,720}.{avif,webp}",
-   "screen": "screen-viz-step-2-{390,780}.webp",
+   "screen": "screen-viz-step-2-{366,732}.webp",
    "usedBefore": [
     "ai-visualizer.html"
    ],
@@ -342,7 +342,7 @@
    "class": "site",
    "alt": "AI pool visualizer step 3 on a phone: an AI concept of a pool in the homeowner's own backyard, labelled with the builder's name",
    "framed": "viz-step-3-{360,720}.{avif,webp}",
-   "screen": "screen-viz-step-3-{390,780}.webp",
+   "screen": "screen-viz-step-3-{366,732}.webp",
    "usedBefore": [
     "ai-visualizer.html"
    ],
@@ -354,7 +354,7 @@
    "class": "site",
    "alt": "A pool builder's live ScrollBuilt website on a phone: the build film opens on the homeowner's backyard as it is today",
    "framed": "site-live-{360,720}.{avif,webp}",
-   "screen": "screen-site-live-{390,780}.webp",
+   "screen": "screen-site-live-{366,732}.webp",
    "usedBefore": [],
    "usedOn": []
   },
@@ -362,7 +362,7 @@
    "class": "site",
    "alt": "The ScrollBuilt editor on a phone: the pool builder's own page, ready to tap and change, with Publish at the top",
    "framed": "editor-page-{360,720}.{avif,webp}",
-   "screen": "screen-editor-page-{390,780}.webp",
+   "screen": "screen-editor-page-{366,732}.webp",
    "usedBefore": [],
    "usedOn": [
     "help/editing-words-and-photos.html",
@@ -501,6 +501,176 @@
    "usedOn": [
     "switching.html"
    ]
+  }
+ },
+ "legibility": {
+  "crop-lead-card": {
+   "bodyPx": 14,
+   "width": 358
+  },
+  "crop-followup": {
+   "bodyPx": 16,
+   "width": 358
+  },
+  "crop-connected": {
+   "bodyPx": 14,
+   "width": 316
+  },
+  "crop-ai-score": {
+   "bodyPx": 14,
+   "width": 322
+  },
+  "crop-proposal-opened": {
+   "bodyPx": 14,
+   "width": 336
+  },
+  "crop-review-request": {
+   "bodyPx": 15,
+   "width": 390
+  },
+  "crop-chat-answer": {
+   "bodyPx": 16,
+   "width": 358
+  },
+  "crop-viz-lead": {
+   "bodyPx": 14,
+   "width": 358
+  },
+  "crop-proposal-total": {
+   "bodyPx": 16,
+   "width": 350
+  },
+  "crop-switch-paste": {
+   "bodyPx": 14,
+   "width": 366
+  },
+  "crop-address-map": {
+   "bodyPx": 14,
+   "width": 366
+  },
+  "crop-domain-waiting": {
+   "bodyPx": 14,
+   "width": 366
+  },
+  "screen-address-map": {
+   "bodyPx": 14,
+   "width": 366
+  },
+  "screen-ai-report": {
+   "bodyPx": 14,
+   "width": 366
+  },
+  "screen-ask-ai": {
+   "bodyPx": 14,
+   "width": 366
+  },
+  "screen-chat-inbox": {
+   "bodyPx": 14,
+   "width": 366
+  },
+  "screen-domain-connected": {
+   "bodyPx": 14,
+   "width": 366
+  },
+  "screen-domain-waiting": {
+   "bodyPx": 14,
+   "width": 366
+  },
+  "screen-draft-landscaping-1": {
+   "bodyPx": 16,
+   "width": 366
+  },
+  "screen-draft-landscaping-2": {
+   "bodyPx": 13,
+   "width": 366
+  },
+  "screen-draft-landscaping-3": {
+   "bodyPx": 12,
+   "width": 366
+  },
+  "screen-draft-pools-1": {
+   "bodyPx": 16,
+   "width": 366
+  },
+  "screen-draft-pools-2": {
+   "bodyPx": 17,
+   "width": 366
+  },
+  "screen-draft-pools-3": {
+   "bodyPx": 12,
+   "width": 366
+  },
+  "screen-editor-page": {
+   "bodyPx": 16,
+   "width": 366
+  },
+  "screen-editor-text": {
+   "bodyPx": 14,
+   "width": 366
+  },
+  "screen-lead-chat": {
+   "bodyPx": 14,
+   "width": 366
+  },
+  "screen-lead-form": {
+   "bodyPx": 14,
+   "width": 366
+  },
+  "screen-lead-visualizer": {
+   "bodyPx": 14,
+   "width": 366
+  },
+  "screen-leads": {
+   "bodyPx": 14,
+   "width": 366
+  },
+  "screen-proposal-opened": {
+   "bodyPx": 14,
+   "width": 366
+  },
+  "screen-proposal": {
+   "bodyPx": 18,
+   "width": 366
+  },
+  "screen-review-request": {
+   "bodyPx": 15,
+   "width": 366
+  },
+  "screen-site-chat": {
+   "bodyPx": 16,
+   "width": 366
+  },
+  "screen-site-live": {
+   "bodyPx": 16,
+   "width": 366
+  },
+  "screen-start-draft": {
+   "bodyPx": 16,
+   "width": 366
+  },
+  "screen-switch-paste": {
+   "bodyPx": 14,
+   "width": 366
+  },
+  "screen-today-week": {
+   "bodyPx": 16,
+   "width": 366
+  },
+  "screen-today": {
+   "bodyPx": 16,
+   "width": 366
+  },
+  "screen-viz-step-1": {
+   "bodyPx": 15,
+   "width": 366
+  },
+  "screen-viz-step-2": {
+   "bodyPx": 15,
+   "width": 366
+  },
+  "screen-viz-step-3": {
+   "bodyPx": 14,
+   "width": 366
   }
  }
 }
