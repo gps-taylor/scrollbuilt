@@ -168,8 +168,7 @@
       const send = url => fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) }).then(r => { if (!r.ok) throw new Error(r.status); });
       try {
         if (api) await send(api.replace(/\/$/, '') + '/public/enquiry').catch(() => send(form.action)); else await send(form.action);
-        form.style.display = 'none'; $('.done').classList.add('show'); $('#done-market').textContent = data.zip ? 'ZIP ' + data.zip : 'your territory';
-        if (data.territory_status === 'taken') { $('.done h2').textContent = 'Got it. You’re on the waitlist' + (data.zip ? ' for ZIP ' + data.zip : '') + '.'; $('.done .lede').textContent = 'We’ll be in touch if it opens, and within one business day about nearby ZIP codes.'; }
+        form.style.display = 'none'; $('.done').classList.add('show');
         scrollTo({ top: 0, behavior: 'smooth' });
       } catch (err) { ok.className = 'ok bad'; ok.innerHTML = 'Something went wrong. Email us at <a href="mailto:hello@scrollbuilt.com" style="text-decoration:underline">hello@scrollbuilt.com</a>.'; }
     });
