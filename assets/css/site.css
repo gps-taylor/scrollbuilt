@@ -581,10 +581,11 @@ html.menu-open .nav .logo{color:var(--ink)!important}
 @media (min-width:900px){.frow:has(>.crop){grid-template-columns:minmax(0,360px) 1fr;gap:48px}.frow:nth-child(even):has(>.crop){grid-template-columns:1fr minmax(0,360px)}}
 .final-cta.product .crop.final{order:3;margin-top:8px;text-align:left;color:var(--ink)}
 @media (min-width:900px){.final-cta.product .crop.final{grid-column:2;grid-row:1/span 4;order:0}}
-/* D167: columns that sit side by side share their rows (subgrid), so a longer label or heading can
-   never push one picture lower than its neighbours. */
-.tl.shots.three{grid-template-rows:repeat(4,auto);row-gap:0}
-.tl.shots.three>.s{display:grid;grid-row:span 4;grid-template-rows:subgrid;align-content:start}
-@media (min-width:901px){.why:has(.crop){grid-template-rows:repeat(4,auto);row-gap:0}.why:has(.crop)>.c{display:grid;grid-row:span 4;grid-template-rows:subgrid;align-content:start}}
+/* D170: side-by-side columns line their pictures up by reserving the same room for the label (one
+   line) and the heading (two lines). Not subgrid: iPhone Safari sized those rows too short and the
+   phones covered the captions and the line below. */
+.tl.shots.three .d{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tl.shots.three h3{line-height:1.25;min-height:2.5em}
+@media (min-width:901px){.why:has(.crop) .c h3{min-height:2.6em}}
 /* Safety net only: every overflow is fixed at its cause (D167). */
 html,body{overflow-x:clip}
