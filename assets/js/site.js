@@ -9,7 +9,13 @@
 
   // reveal on scroll
   const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('v'); io.unobserve(x.target); } }), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
-  $$('.in').forEach(el => { const sib = [...el.parentElement.children].filter(c => c.classList.contains('in')); const i = sib.indexOf(el);
+  // What is already on screen when the page opens shows at once (no fade), so the first screen is
+  // never held back; everything further down fades in as it scrolls into view.
+  const fold = innerHeight;
+  const first = $$('.in').filter(el => el.getBoundingClientRect().top < fold);
+  first.forEach(el => { el.style.transition = 'none'; el.classList.add('v'); });
+  requestAnimationFrame(() => requestAnimationFrame(() => first.forEach(el => { el.style.transition = ''; })));
+  $$('.in').forEach(el => { if (first.includes(el)) return; const sib = [...el.parentElement.children].filter(c => c.classList.contains('in')); const i = sib.indexOf(el);
     if (sib.length > 2) el.style.transitionDelay = (i % 6) * 80 + 'ms'; io.observe(el); });
 
   // film grain
@@ -33,9 +39,16 @@
       const every = saver ? 8 : s === 'm' ? 3 : 2, keep = []; for (let i = 0; i < N; i += every) keep.push(i);
       if (keep[keep.length - 1] !== N - 1) keep.push(N - 1);
       const order = []; for (const step of [16, 8, 4, 2, 1]) for (let k = 0; k < keep.length; k += step) if (!order.includes(keep[k])) order.push(keep[k]);
+      // A frame is kept only once decoded, so drawing it never stalls the page. The first frame comes
+      // now; the rest wait for the page to finish loading (or the first scroll), so they never compete
+      // with the first screen. The poster covers the film until then.
       let q = 0; const next = () => { if (q >= order.length) return; const i = order[q++]; const im = new Image(); im.decoding = 'async';
-        im.onload = () => { frames[i] = im; next(); }; im.onerror = next; im.src = `${src}${s}/f_${String(i + 1).padStart(4, '0')}.webp`; };
-      for (let k = 0; k < 6; k++) next();
+        im.onload = () => (im.decode ? im.decode() : Promise.resolve()).catch(() => {}).then(() => { frames[i] = im; if (started) next(); });
+        im.onerror = () => { if (started) next(); }; im.src = `${src}${s}/f_${String(i + 1).padStart(4, '0')}.webp`; };
+      let started = false; next();
+      const go = () => { if (started || set !== s) return; started = true; removeEventListener('scroll', go); for (let k = 0; k < 6; k++) next(); };
+      addEventListener('scroll', go, { passive: true, once: true });
+      if (document.readyState === 'complete') setTimeout(go, 300); else addEventListener('load', () => setTimeout(go, 300), { once: true });
     }
     function size() { dpr = Math.min(devicePixelRatio || 1, 2); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr; last = null; load(); }
     size(); addEventListener('resize', size);

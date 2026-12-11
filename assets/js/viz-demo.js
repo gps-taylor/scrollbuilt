@@ -16,7 +16,15 @@
     range.addEventListener('input', set); set();
   });
 
-  fetch(src).then((r) => (r.ok ? r.json() : [])).then((all) => roots.forEach((root) => init(root, all))).catch(() => {});
+  // The demo's data and images load only when a demo comes near the screen, so the first screen
+  // never waits on them.
+  let data = null;
+  const getData = () => (data ||= fetch(src).then((r) => (r.ok ? r.json() : [])).catch(() => []));
+  const start = (root) => getData().then((all) => init(root, all)).catch(() => {});
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { io.unobserve(e.target); start(e.target); } }), { rootMargin: '600px 0px' });
+    roots.forEach((r) => io.observe(r));
+  } else roots.forEach(start);
 
   function init(root, all) {
     const want = (root.dataset.trades || 'all').split(',');
