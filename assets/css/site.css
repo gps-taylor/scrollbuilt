@@ -555,7 +555,8 @@ html.menu-open .nav .logo{color:var(--ink)!important}
  .tl.shots .s{padding:0}.tl.shots .s:before,.tl.shots .s:after{display:none}
  .tl.shots h3{font-size:18px}.tl.shots p{font-size:15px}.tl.shots .shot{max-width:none;width:100%}
 }
-.why li:has(.soon){display:block}.why li .soon{display:block;margin-top:4px}
+/* A row with a note keeps its tick: the text and its note sit in one span beside it. */
+.why li .soon{display:block;margin-top:4px}
 .frows{display:grid;gap:40px;margin-top:36px;max-width:880px}
 .frow{display:grid;grid-template-columns:132px 1fr;gap:20px;align-items:center}
 .frow .shot{width:100%}

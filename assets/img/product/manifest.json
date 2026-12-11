@@ -518,11 +518,11 @@
   },
   "crop-ai-score": {
    "bodyPx": 14,
-   "width": 322
+   "width": 358
   },
   "crop-proposal-opened": {
    "bodyPx": 14,
-   "width": 336
+   "width": 358
   },
   "crop-review-request": {
    "bodyPx": 15,
