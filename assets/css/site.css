@@ -345,6 +345,7 @@ footer .legal{margin-top:28px;padding-top:20px;border-top:1px solid var(--rule-d
 .try input::placeholder{color:var(--tone)}
 .try input:focus-visible,.try select:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
 .try button{width:100%}
+.try-nosite{grid-column:1/-1;justify-self:start;font-size:14px;color:inherit;opacity:.85;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:760px){
 .chapter.first p{margin-top:12px}
 .try{margin-top:16px;gap:8px}

@@ -111,18 +111,16 @@
   // or can't be reached, nothing changes and they keep going to the short form.
   const api = $('meta[name="sb-api"]')?.content, app = $('meta[name="sb-app"]')?.content;
   const drafts = $$('a[data-draft]'), tryForm = $('#try');
-  // The form on the first screen starts a draft. A trade we have no design for yet, or the draft
-  // page being closed, goes to the short form instead, carrying what was typed.
+  // The form on the first screen asks one thing, their website, and builds the draft from it (D179).
+  // With the draft page closed or unreachable, it goes to the short form instead, carrying the address.
   let draftsOpen = true;
   if (tryForm) tryForm.addEventListener('submit', e => {
-    const t = tryForm.trade.value;
-    if (draftsOpen && (t === 'pools' || t === 'landscaping')) return;
+    const w = tryForm.website;
+    w.value = w.value.trim().replace(/\s+/g, '');
+    if (!w.value) { e.preventDefault(); w.focus(); return; }
+    if (draftsOpen) return;
     e.preventDefault();
-    const q = new URLSearchParams({ business: tryForm.name.value.trim(), market: tryForm.city.value.trim(), ref: 'home' });
-    // The trade they picked carries over, so the short form doesn't ask it twice.
-    const industry = { pools: 'Pools & spas', landscaping: 'Landscaping & outdoor living', 'custom-homes': 'Custom homes', remodel: 'Remodeling', roofing: 'Roofing & solar', adu: 'ADUs & casitas', decks: 'Decks, patios & pergolas', other: 'Other' }[t];
-    if (industry) q.set('industry', industry);
-    location.href = 'contact.html?' + q;
+    location.href = 'contact.html?' + new URLSearchParams({ website: w.value, ref: 'home' });
   });
   if (api && app && (drafts.length || tryForm)) {
     const go = () => drafts.forEach(a => {
@@ -131,7 +129,10 @@
       if ('draftLabel' in a.dataset) a.textContent = 'See my site in 30 seconds ';
     });
     let known = null; try { known = sessionStorage.getItem('sb-draft'); } catch (e) {}
-    if (tryForm) tryForm.action = app + '/start';
+    if (tryForm) {
+      tryForm.action = app + '/start';
+      const ns = $('[data-nosite]', tryForm); if (ns) ns.href = app + '/start?nosite=1';
+    }
     if (known === '1') go();
     else if (known === '0') draftsOpen = false;
     else fetch(api + '/public/try').then(r => r.json()).then(r => {
