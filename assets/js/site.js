@@ -151,7 +151,7 @@
     // "City or ZIP" on the first screen: a ZIP code fills the ZIP box too.
     if (/^\d{5}$/.test(pre('market', 80)) && form.zip && !form.zip.value) form.zip.value = pre('market', 80);
     if (pre('phone', 40)) form.phone.value = pre('phone', 40);
-    form.business.value = pre('business', 80); form.ref.value = pre('ref', 20);
+    form.business.value = pre('business', 80); form.ref.value = pre('ref', 20) || form.ref.value;
     // Arriving from the first screen: the trade is known, so start at the ZIP code.
     if (pre('ref', 20) === 'home' && form.industry.value && form.zip && !form.zip.value) form.zip.focus({ preventScroll: true });
     // Only a link to one of our own draft sites is passed on to the team.

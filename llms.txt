@@ -5,12 +5,16 @@
 ## Prices
 - Free to build. Pay when you go live: $249 a month billed yearly ($2,988 up front), or $299 month to month. No setup fee.
 - Annual and monthly are the same plan; annual costs less for paying for the year. Any business, anywhere, can be a customer.
-- Add-ons: Care $99 a month (unlimited small changes made by a person), AI visualizer $49 a month for any trade (a homeowner uploads a yard photo and gets an AI concept of a pool or new landscaping in their own yard in about a minute; the first design is free for the homeowner, and once they leave their details the contractor gets a lead with the photo and options; up to 100 designs a month; included in custom builds), social posting $29 a month.
-- Custom builds (https://scrollbuilt.com/custom.html): $1,500 or $2,000 setup, then $599 a month on a 12-month term. After the first year, you move to the standard plan with the add-ons you use (for a pool builder, $447 a month, or $397 billed yearly). Or download your site and take it with you.
+- One plan, everything included. There are no add-ons: the AI visualizer, social posting and connecting your web address all come with the plan.
+- Hands-on help: Want us to build it, launch it or run it for you? Talk to us. Contact form: https://scrollbuilt.com/contact.html. Call or text (888) 881-0005.
 
 ## What is included
 - A website with a build film that brings a job to life as visitors scroll, an editor that works on a phone, and Ask AI edits in plain words (up to 20 a month). AI drafts the words; the contractor approves every word before anything goes live.
 - One change a month made by a person.
+- AI visualizer for pool builders and landscapers, up to 100 designs a month: a homeowner uploads a yard photo and gets an AI concept of a pool or new landscaping in their own yard in about a minute; the first design is free for the homeowner, and once they leave their details the contractor gets a lead with the photo and options.
+- Social posting, up to 12 posts a month: AI drafts each post, the contractor approves it, and it posts.
+- Connecting the contractor's own web address, free; we'll do it for them on request.
+- Up to 3 people on one login.
 - Lead inbox, instant email replies to new leads, follow-up reminders, review requests, proposal pages and AI website chat that answers from the contractor’s own pages and hands anything else to them.
 - Search and AI settings and a monthly AI visibility report. Nobody can promise search rankings or that an AI assistant will recommend a business.
 - Missed-call text-back is switching on: it needs a local number registered in each business's name, and carrier approval usually takes one to three weeks.
@@ -20,6 +24,7 @@
 
 ## Pages
 - [Pricing](https://scrollbuilt.com/pricing.html)
+- [Hands-on help: we design it, launch it and keep it up to date for you](https://scrollbuilt.com/custom.html)
 - [What you get](https://scrollbuilt.com/what-you-get.html)
 - [FAQ](https://scrollbuilt.com/faq.html)
 - [Help for customers](https://scrollbuilt.com/help/)

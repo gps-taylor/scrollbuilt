@@ -591,3 +591,4 @@ html.menu-open .nav .logo{color:var(--ink)!important}
 @media (min-width:901px){.why:has(.crop) .c h3{min-height:2.6em}}
 /* Safety net only: every overflow is fixed at its cause (D167). */
 html,body{overflow-x:clip}
+.talk .lede a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
