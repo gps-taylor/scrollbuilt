@@ -132,6 +132,8 @@ em{font-style:normal}
 .ind .pill{position:absolute;top:16px;left:16px;z-index:2;margin:0;font-family:var(--label);font-weight:600;font-size:14px;line-height:1.2;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:6px 10px;border-radius:3px}
 .after-note{margin-top:24px;color:var(--grey)}
 .after-note a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+/* Trade tiles come from the shared trade list (D191); two live trades sit side by side, wider. */
+.inds[data-count="1"],.inds[data-count="2"]{grid-template-columns:repeat(2,1fr)}.inds[data-count="2"] .ind,.inds[data-count="1"] .ind{aspect-ratio:4/3}
 @media (max-width:900px){.inds{grid-template-columns:1fr 1fr}}
 @media (max-width:540px){.inds{grid-template-columns:1fr}.ind{aspect-ratio:5/4}}
 

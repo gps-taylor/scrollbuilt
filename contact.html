@@ -37,12 +37,9 @@
         <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
         <label class="full">Industry
           <select name="industry" required>
-            <option value="" disabled selected>Choose your trade</option>
-            <option>Pools &amp; spas</option><option>Custom homes</option><option>Landscaping &amp; outdoor living</option>
-            <option>Remodeling</option><option>Roofing &amp; solar</option><option>ADUs &amp; casitas</option>
-            <option>Decks, patios &amp; pergolas</option><option>Other</option>
+            <!-- sb:trades options --><option value="" disabled selected>Choose your trade</option><option>Pools &amp; spas</option><option>Landscaping &amp; outdoor living</option><option>Other</option><!-- /sb:trades -->
           </select></label>
-        <label>Your main ZIP code<input name="zip" placeholder="e.g. 89052" required inputmode="numeric" pattern="[0-9]{5}" maxlength="5" autocomplete="postal-code" title="Five digits"></label>
+        <label>Where you work (city or ZIP, optional)<input name="zip" placeholder="e.g. Henderson or 89052" maxlength="80" autocomplete="address-level2"></label>
         <label>Timeline (optional)
           <select name="timeline">
             <option value="" selected>When do you want to launch?</option>
