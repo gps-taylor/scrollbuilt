@@ -120,7 +120,7 @@
   }
 
   // ===== instant draft =====
-  // When the "see your site in 30 seconds" page is open, the main buttons go there. If it is closed
+  // When the "see your site in under a minute" page is open, the main buttons go there. If it is closed
   // or can't be reached, nothing changes and they keep going to the short form.
   const api = $('meta[name="sb-api"]')?.content, app = $('meta[name="sb-app"]')?.content;
   const drafts = $$('a[data-draft]'), tryForm = $('#try');
@@ -139,7 +139,7 @@
     const go = () => drafts.forEach(a => {
       const t = a.dataset.draft;
       a.href = app + '/start' + (t ? '?trade=' + t : '');
-      if ('draftLabel' in a.dataset) a.textContent = 'See my site in 30 seconds ';
+      if ('draftLabel' in a.dataset) a.textContent = 'See my site in under a minute ';
     });
     let known = null; try { known = sessionStorage.getItem('sb-draft'); } catch (e) {}
     if (tryForm) {
@@ -162,7 +162,7 @@
     const pre = (k, max) => (qs.get(k) || '').slice(0, max);
     if (pre('market', 80)) form.market.value = pre('market', 80);
     // "City or ZIP" on the first screen: a ZIP code fills the ZIP box too.
-    if (/^\d{5}$/.test(pre('market', 80)) && form.zip && !form.zip.value) form.zip.value = pre('market', 80);
+    if (pre('market', 80) && form.zip && !form.zip.value) form.zip.value = pre('market', 80);
     if (pre('phone', 40)) form.phone.value = pre('phone', 40);
     form.business.value = pre('business', 80); form.ref.value = pre('ref', 20) || form.ref.value;
     // Arriving from the first screen: the trade is known, so start at the ZIP code.
