@@ -121,21 +121,24 @@ em{font-style:normal}
 .sec-head .lede{margin-top:0}
 @media (min-width:900px){.sec-head{grid-template-columns:1fr minmax(0,26em)}}
 .inds{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
-.ind{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;color:var(--paper);background:var(--ink);display:flex;flex-direction:column;justify-content:flex-end;padding:20px}
+.ind{position:relative;border-radius:var(--r);clip-path:inset(0 round var(--r));aspect-ratio:4/5;color:var(--paper);background:var(--ink);display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:16px;padding:16px 20px 20px}
 .ind img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform var(--slow) var(--ease)}
-.ind:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,20,23,.86),rgba(18,20,23,.1) 58%)}
+.ind:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,20,23,.9),rgba(18,20,23,.55) 38%,rgba(18,20,23,.08) 70%)}
 .ind:hover img{transform:scale(1.03)}
-.ind>div{position:relative;z-index:2}
+.ind>div{position:relative;z-index:2;min-width:0;max-width:100%;overflow-wrap:break-word}
 .ind b{display:block;font-weight:600;font-size:28px;line-height:1.08;letter-spacing:-.02em}
 .ind span{font-size:16px;font-weight:500;display:block;margin-top:8px}
 .ind:hover div span{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
-.ind .pill{position:absolute;top:16px;left:16px;z-index:2;margin:0;font-family:var(--label);font-weight:600;font-size:14px;line-height:1.2;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:6px 10px;border-radius:3px}
+.ind .pill{position:relative;z-index:2;margin:0;max-width:100%;font-family:var(--label);font-weight:600;font-size:14px;line-height:1.2;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:6px 10px;border-radius:3px}
 .after-note{margin-top:24px;color:var(--grey)}
 .after-note a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
-/* Trade tiles come from the shared trade list (D191); two live trades sit side by side, wider. */
+/* Trade tiles come from the shared trade list (D191): one or two live trades sit side by side, three
+   or more are 3-up on desktop and 2-up on tablets; phones stack them (D192). The badge is in the
+   tile's flow, top-left, and the title and link sit bottom-left, so they can't overlap; a tile grows
+   to fit its text rather than clip it (no fixed height: aspect-ratio keeps its automatic minimum). */
 .inds[data-count="1"],.inds[data-count="2"]{grid-template-columns:repeat(2,1fr)}.inds[data-count="2"] .ind,.inds[data-count="1"] .ind{aspect-ratio:4/3}
-@media (max-width:900px){.inds{grid-template-columns:1fr 1fr}}
-@media (max-width:540px){.inds{grid-template-columns:1fr}.ind{aspect-ratio:5/4}}
+@media (max-width:900px){.inds,.inds[data-count]{grid-template-columns:1fr 1fr}}
+@media (max-width:699px){.inds,.inds[data-count]{grid-template-columns:1fr}}
 
 /* the problem */
 .versus{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
@@ -594,3 +597,5 @@ html.menu-open .nav .logo{color:var(--ink)!important}
 /* Safety net only: every overflow is fixed at its cause (D167). */
 html,body{overflow-x:clip}
 .talk .lede a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+/* Phones: tiles stacked full width, about 4:3 and at least 260px tall, growing with their text (D192). Last, so it wins over .samples .ind. */
+@media (max-width:699px){.inds .ind,.inds[data-count] .ind,.samples .ind{aspect-ratio:auto;min-height:max(260px,calc((100vw - 2 * var(--gut)) * .75))}}
