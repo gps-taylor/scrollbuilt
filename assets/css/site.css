@@ -493,10 +493,13 @@ html.menu-open .nav .logo{color:var(--ink)!important}
 .vzd-ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .vzd-before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
 .vzd-handle{position:absolute;top:0;bottom:0;left:var(--p);width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 0 1px rgba(18,20,23,.18);pointer-events:none}
-.vzd-handle:after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff var(--arrows,none) center/22px no-repeat;box-shadow:0 2px 10px rgba(18,20,23,.3)}
-.vzd-handle:before{content:"\2039\00a0\00a0\203A";position:absolute;top:50%;left:50%;transform:translate(-50%,-52%);z-index:1;color:var(--ink);font-weight:700;font-size:20px;line-height:1;white-space:nowrap}
+/* Handle: a round knob with two SVG chevrons, centred by flexbox so no font can shift them (D194). */
+.vzd-knob{position:absolute;top:50%;left:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:#fff;color:var(--ink);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 1px rgba(18,20,23,.08),0 2px 6px rgba(18,20,23,.18),0 8px 22px rgba(18,20,23,.22)}
+.vzd-knob svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.vzd-knob path{vector-effect:non-scaling-stroke}
+@media (min-width:700px){.vzd-knob{width:64px;height:64px;margin:-32px 0 0 -32px}.vzd-knob svg{width:28px;height:28px}}
 .vzd-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;-webkit-appearance:none;appearance:none}
-.vzd-range:focus-visible ~ .vzd-handle:after{outline:3px solid var(--brand);outline-offset:2px}
+.vzd-range:focus-visible ~ .vzd-handle .vzd-knob{outline:3px solid var(--brand);outline-offset:2px}
 .vzd-tag,.vzd-cap{position:absolute;z-index:1;padding:5px 10px;border-radius:999px;background:rgba(18,20,23,.72);color:#fff;font-family:var(--label);font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;pointer-events:none}
 .vzd-tag{top:12px;left:12px}
 .vzd-cap{bottom:12px}.vzd-cap.b{left:12px}.vzd-cap.a{right:12px}
