@@ -598,4 +598,4 @@ html.menu-open .nav .logo{color:var(--ink)!important}
 html,body{overflow-x:clip}
 .talk .lede a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
 /* Phones: tiles stacked full width, about 4:3 and at least 260px tall, growing with their text (D192). Last, so it wins over .samples .ind. */
-@media (max-width:699px){.inds .ind,.samples .ind{aspect-ratio:auto;min-height:max(260px,calc((100vw - 2 * var(--gut)) * .75))}}
+@media (max-width:699px){.inds .ind,.inds[data-count] .ind,.samples .ind{aspect-ratio:auto;min-height:max(260px,calc((100vw - 2 * var(--gut)) * .75))}}
