@@ -495,9 +495,9 @@ html.menu-open .nav .logo{color:var(--ink)!important}
 .vzd-handle{position:absolute;top:0;bottom:0;left:var(--p);width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 0 1px rgba(18,20,23,.18);pointer-events:none}
 /* Handle: a round knob with two SVG chevrons, centred by flexbox so no font can shift them (D194). */
 .vzd-knob{position:absolute;top:50%;left:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:#fff;color:var(--ink);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 1px rgba(18,20,23,.08),0 2px 6px rgba(18,20,23,.18),0 8px 22px rgba(18,20,23,.22)}
-.vzd-knob svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.vzd-knob svg{display:block;width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
 .vzd-knob path{vector-effect:non-scaling-stroke}
-@media (min-width:700px){.vzd-knob{width:64px;height:64px;margin:-32px 0 0 -32px}.vzd-knob svg{width:28px;height:28px}}
+@media (min-width:700px){.vzd-knob{width:64px;height:64px;margin:-32px 0 0 -32px}.vzd-knob svg{width:30px;height:30px}}
 .vzd-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;-webkit-appearance:none;appearance:none}
 .vzd-range:focus-visible ~ .vzd-handle .vzd-knob{outline:3px solid var(--brand);outline-offset:2px}
 .vzd-tag,.vzd-cap{position:absolute;z-index:1;padding:5px 10px;border-radius:999px;background:rgba(18,20,23,.72);color:#fff;font-family:var(--label);font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;pointer-events:none}
