@@ -602,3 +602,6 @@ html,body{overflow-x:clip}
 .talk .lede a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
 /* Phones: tiles stacked full width, about 4:3 and at least 260px tall, growing with their text (D192). Last, so it wins over .samples .ind. */
 @media (max-width:699px){.inds .ind,.inds[data-count] .ind,.samples .ind{aspect-ratio:auto;min-height:max(260px,calc((100vw - 2 * var(--gut)) * .75))}}
+
+/* SEO basics list (what you get) */
+.seo-basics{margin-top:40px}.seo-basics h3{margin-bottom:6px}.seo-basics ul{columns:2 300px;column-gap:32px;padding-left:1.2em;margin-top:10px}.seo-basics li{margin:0 0 6px;break-inside:avoid}.seo-basics a,.seo-short a{text-decoration:underline;text-underline-offset:3px}.seo-basics p{margin-top:14px;max-width:62ch}.seo-short{margin-top:20px;max-width:70ch}
